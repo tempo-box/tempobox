@@ -2,6 +2,11 @@
   "latest": "1.0.1.3",
   "releases": [
     {
+      "version": "1.0.1.4",
+      "manifestUrl": "https://raw.githubusercontent.com/tempo-box/tempobox/main/releases/1.0.1.4/manifest.json",
+      "notes": "TEST ROLLBACK : ne valide pas l'installation et redémarre automatiquement."
+    },
+    {
       "version": "1.0.1.3",
       "manifestUrl": "https://raw.githubusercontent.com/tempo-box/tempobox/main/releases/1.0.1.3/manifest.json",
       "notes": "Test de téléchargement et de validation OTA"
