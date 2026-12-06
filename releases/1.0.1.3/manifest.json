@@ -1,7 +1,7 @@
 {
   "version": "1.0.1.3",
-  "size": 1425040,
-  "sha256": "a20a067e9d1533f6e64ba2d1f933622429029f84afcad81010a301b2f70a7f9c",
-  "firmwareUrl": "https://github.com/tempo-box/tempobox/releases/download/v1.0.1.3/firmware.bin",
-  "signature": "n2E8uv8IYhDPKDa5oS/X/Y5SQJB/4OzXIeO0Km8xJe4j+n9VLKxRIPrntC/a5ZVr3uKNG+nf9GYu3yZkxmqyCg=="
+  "size": 1426912,
+  "sha256": "f899bd90c7e85683e401168a104f90017897729b40e0bc5e9639d5d1af27a46f",
+  "firmwareUrl": "https://raw.githubusercontent.com/tempo-box/tempobox/main/releases/1.0.1.3/firmware.bin",
+  "signature": "kDH/CnD1taiapIdKMpXQXSMGSEqTRx+xhHeQ72OcvsXxUQWxEhm2n5XUBN+NvGQIQI6j1C7SdfZyc1WMpI7qCQ=="
 }
