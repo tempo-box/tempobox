@@ -2,9 +2,44 @@
   "latest": "1.0.1.3",
   "releases": [
     {
+      "version": "1.0.1.5",
+      "manifestUrl": "https://raw.githubusercontent.com/tempo-box/tempobox/main/releases/1.0.1.5/manifest.json",
+      "notes": "Test fictif : amélioration de l'affichage."
+    },
+    {
+      "version": "1.0.1.4",
+      "manifestUrl": "https://raw.githubusercontent.com/tempo-box/tempobox/main/releases/1.0.1.4/manifest.json",
+      "notes": "Test fictif : optimisation de la connexion Wi-Fi."
+    },
+    {
       "version": "1.0.1.3",
       "manifestUrl": "https://raw.githubusercontent.com/tempo-box/tempobox/main/releases/1.0.1.3/manifest.json",
       "notes": "Test de listing OTA"
+    },
+    {
+      "version": "1.0.1.1",
+      "manifestUrl": "https://raw.githubusercontent.com/tempo-box/tempobox/main/releases/1.0.1.1/manifest.json",
+      "notes": "Test fictif : ajout de diagnostics réseau."
+    },
+    {
+      "version": "1.0.1.0",
+      "manifestUrl": "https://raw.githubusercontent.com/tempo-box/tempobox/main/releases/1.0.1.0/manifest.json",
+      "notes": "Test fictif : ajustement de l'affichage OLED."
+    },
+    {
+      "version": "1.0.0.9",
+      "manifestUrl": "https://raw.githubusercontent.com/tempo-box/tempobox/main/releases/1.0.0.9/manifest.json",
+      "notes": "Test fictif : amélioration de la navigation."
+    },
+    {
+      "version": "1.0.0.8",
+      "manifestUrl": "https://raw.githubusercontent.com/tempo-box/tempobox/main/releases/1.0.0.8/manifest.json",
+      "notes": "Test fictif : correction des messages d'état."
+    },
+    {
+      "version": "1.0.0.7",
+      "manifestUrl": "https://raw.githubusercontent.com/tempo-box/tempobox/main/releases/1.0.0.7/manifest.json",
+      "notes": "Test fictif : mise à jour des informations de maintenance."
     }
   ]
 }
